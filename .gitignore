@@ -1,0 +1,89 @@
+# Ambiente virtual
+.venv/
+venv/
+env/
+
+# Credenciais e variaveis de ambiente
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+secrets.json
+credentials.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Bancos de dados
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+dados/
+
+# Backups e recuperacao
+backups/
+recuperacao/
+migracao/
+backup_legado/
+*.enc
+*.rec
+*.bak
+*.backup
+
+# Chaves e registros de seguranca
+*.key
+*.pem
+*.pfx
+*.p12
+*.crt
+seguranca/
+chave_mestra*
+registro_instalacao.json
+versao_criptografia.json
+identidade_recuperacao.json
+inicializacao.lock
+
+# Logs e auditoria exportada
+logs/
+*.log
+
+# Relatorios e documentos confidenciais
+relatorios/
+*.xlsx
+*.xls
+*.csv
+*.pdf
+*.docx
+
+# Comunicacoes
+emails/
+*.eml
+*.msg
+
+# Arquivos temporarios
+*.tmp
+*.temp
+*.swp
+
+# Editores
+.vscode/
+.idea/
+
+# Sistema operacional
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Distribuicao
+build/
+dist/
+*.egg-info/

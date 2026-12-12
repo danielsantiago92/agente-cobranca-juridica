@@ -1,6 +1,50 @@
 # Agente de Cobrança Jurídica
 
+![Python](https://img.shields.io/badge/Python-3.12-blue)
+![Tests](https://img.shields.io/badge/Tests-1047%20passed-brightgreen)
+![Version](https://img.shields.io/badge/Version-1.0.0-blue)
+![Streamlit](https://img.shields.io/badge/Streamlit-App-red)
+![SQLite](https://img.shields.io/badge/Database-SQLite-blue)
+![AI](https://img.shields.io/badge/AI-Groq-orange)
+![Status](https://img.shields.io/badge/Status-Homologado-green)
+
+
 ## Versão 1.0.0 — Homologação local
+
+## Demonstração do sistema
+
+### Dashboard financeiro
+
+Visão consolidada dos indicadores financeiros, honorários,
+pagamentos e inadimplência.
+
+![Dashboard financeiro](docs/imagens/dashboard.png)
+
+### Autenticação e controle de acesso
+
+![Tela de login](docs/imagens/login.png)
+
+### Gestão de clientes
+
+![Gestão de clientes](docs/imagens/clientes.png)
+
+### Controle financeiro
+
+![Controle financeiro](docs/imagens/financeiro.png)
+
+### Agente inteligente de cobrança
+
+![Gestão de cobranças](docs/imagens/cobrancas.png)
+
+### Supervisão e aprovação humana
+
+![Aprovação de cobranças](docs/imagens/aprovacoes.png)
+
+> Todas as informações apresentadas nas imagens são fictícias
+> e destinadas exclusivamente à demonstração do sistema.
+
+---
+
 
 ### 1. Apresentação
 
